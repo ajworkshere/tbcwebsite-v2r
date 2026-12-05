@@ -1,0 +1,61 @@
+/* Bring the Vault's existing content into the shared brand layout. */
+.vault-main .hero,
+.vault-main .sec,
+.vault-main .answer-strip{padding-inline:0}
+.vault-main .hero-inner,
+.vault-main .wrap,
+.vault-main .answer-strip{width:calc(100% - 96px);max-width:var(--brand-width);margin-inline:auto}
+.vault-main .hero{padding-block:52px 72px}
+.vault-main .hero-inner{gap:80px;align-items:end;border-bottom:1px solid var(--brand-line);padding-bottom:72px}
+.vault-main .hero h1{max-width:16ch;margin:24px 0 28px}
+.vault-main .lead{font-size:clamp(17px,1.45vw,21px);line-height:1.55;max-width:52ch;color:#c5c5c5}
+.vault-main .tag{font:400 11px/1.6 var(--font-mono);letter-spacing:.12em;color:#aaa}
+.vault-main .hero-note{max-width:420px;border-radius:20px;padding:32px}
+.vault-main .hero-note h2{font-size:24px;margin-bottom:12px}
+.vault-main .sec{padding-bottom:104px}
+.vault-main .vault-starting-point{background:#fff;color:#111}
+.vault-main .vault-starting-point .section-head h2{color:#000}
+.vault-main .vault-starting-point .tag{color:#666}
+.vault-main .vault-starting-point .section-lead,
+.vault-main .vault-starting-point .path-card p{color:#555}
+.vault-main .vault-starting-point .path-card{border-top-color:#ddd}
+.vault-main .vault-practical-answers{background:#fff;color:#111}
+.vault-main .vault-practical-answers .tag{color:#666}
+.vault-main .vault-practical-answers .section-lead,
+.vault-main .vault-practical-answers .guide-card p{color:#555}
+.vault-main .vault-practical-answers .section-head h2{color:#000}
+.vault-main .vault-practical-answers .guide-card{border-top-color:#ddd}
+.vault-main .vault-quick-checks{background:#fff;color:#111}
+.vault-main .vault-quick-checks .tag{color:#666}
+.vault-main .vault-quick-checks .section-head h2{color:#000}
+.vault-main .vault-quick-checks .section-lead{color:#555}
+.vault-main .vault-quick-checks .check-grid{background:#ddd;border-color:#ddd}
+.vault-main .vault-quick-checks .check-card{background:#fff;color:#111}
+.vault-main .vault-quick-checks .check-card p{color:#555}
+.vault-main .section-head{display:grid;grid-template-columns:1.15fr 1fr;gap:40px 80px;align-items:end;margin-bottom:44px}
+.vault-main .section-head h2{margin-top:20px}
+.vault-main .vault-starting-point .section-head .tag{display:block;margin-bottom:24px}
+.vault-main .vault-starting-point .section-head h2{margin-top:0}
+.vault-main .section-lead{max-width:42ch}
+.vault-main .path-grid,.vault-main .guide-grid{gap:32px}
+.vault-main .path-card,.vault-main .guide-card{min-height:0;padding:24px 0;border:0;border-top:1px solid var(--brand-line);border-radius:0;background:none}
+.vault-main .path-card h3,.vault-main .guide-card h3{margin:24px 0 12px}
+.vault-main .path-card p,.vault-main .guide-card p,.vault-main .feature-copy p,.vault-main .check-card p,.vault-main .foundation-body{font:400 15px/1.65 var(--font-sans);color:#aaa}
+.vault-main .path-card a,.vault-main .read{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;font:500 14px/1.5 var(--font-sans);letter-spacing:0;text-transform:none}
+.vault-main .featured-card{border-radius:24px;grid-template-columns:1fr 1fr}
+.vault-main .feature-media{display:block;min-width:0;min-height:320px;overflow:hidden}
+.vault-main .feature-media img{display:block;width:100%;height:100%;object-fit:cover}
+.vault-main .feature-copy h3{font-size:clamp(28px,3vw,42px);margin:24px 0 16px}
+.vault-main .foundation-grid{gap:32px;border:0}
+.vault-main .foundation-cell{padding:24px 0;border:0;border-top:1px solid var(--brand-line)}
+.vault-main .foundation-title{font:600 20px/1.25 var(--font-display);letter-spacing:-.025em;margin-bottom:12px}
+.vault-main .check-card{padding:28px}
+.vault-main .check-card h3{margin-bottom:12px}
+.vault-main .answer-strip{padding-block:90px 100px}
+.vault-main .answer-strip h2{margin:0 auto 24px;text-align:center}
+.vault-main .answer-strip p{margin-inline:auto;text-align:center}
+.vault-main .answer-strip .brand-button{margin-top:24px}
+.vault-main .answer-strip .btn{min-height:52px;padding:15px 24px;font:500 14px/1.4 var(--font-sans);letter-spacing:0;text-transform:none}
+@media(max-width:1000px){.vault-main .hero-inner,.vault-main .wrap,.vault-main .answer-strip{width:calc(100% - 56px)}.vault-main .hero-inner,.vault-main .section-head{gap:40px}}
+@media(max-width:900px){.vault-main .hero-inner{grid-template-columns:1fr}.vault-main .hero-note{justify-self:start}.vault-main .section-head{grid-template-columns:1fr;gap:20px}.vault-main .featured-card{grid-template-columns:1fr}.vault-main .feature-media{height:300px;min-height:0}.vault-main .foundation-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.vault-main .hero-inner,.vault-main .wrap,.vault-main .answer-strip{width:calc(100% - 40px)}.vault-main .hero{padding-block:32px 48px}.vault-main .hero-inner{padding-bottom:48px;gap:32px}.vault-main .sec{padding-bottom:64px}.vault-main .section-head{margin-bottom:28px}.vault-main .path-grid,.vault-main .guide-grid,.vault-main .foundation-grid{grid-template-columns:1fr;gap:0}.vault-main .feature-copy{padding:28px}.vault-main .answer-strip{padding-block:64px}}
