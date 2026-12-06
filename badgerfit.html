@@ -161,6 +161,17 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
   .bf-demo-answer input {flex:none;width:1rem;height:1rem;margin:0;accent-color:#a14b31}
   [data-preview-answer-status] {min-height:1.5em}
 </style>
+<style>
+  .bf-preview-shoe-map {position:relative;width:100%;aspect-ratio:522 / 296;border-radius:.85rem;overflow:hidden;background:#f6efe4;margin:.75rem 0}
+  .bf-preview-shoe-map[hidden] {display:none}
+  .bf-preview-shoe-map img,.bf-preview-shoe-map svg {position:absolute;inset:0;display:block;width:100%;height:100%}
+  .bf-preview-shoe-map img {pointer-events:none}
+  .bf-preview-shoe-map svg {touch-action:manipulation}
+  .bf-preview-shoe-map path {cursor:pointer;fill:#ffdeb4;fill-opacity:.08;stroke:#fff0de;stroke-width:1.5;stroke-dasharray:4 2;vector-effect:non-scaling-stroke;paint-order:stroke fill}
+  .bf-preview-shoe-map path:hover,.bf-preview-shoe-map path:focus-visible {fill-opacity:.27;stroke:#fff;stroke-dasharray:none;stroke-width:3;outline:none}
+  .bf-preview-shoe-map path[aria-pressed="true"] {fill:#b45535;fill-opacity:.6;stroke:#fff1df;stroke-dasharray:none;stroke-width:2.5}
+  .bf-preview-shoe-map path[aria-pressed="true"]:focus-visible {stroke:#fff;stroke-width:4}
+</style>
 </head>
 <body>
 <a href="#main-content" class="brand-skip">Skip to content</a>
@@ -264,6 +275,15 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
       <div class="brand-demo-start">
         <span class="brand-kicker">01 / Choose an area</span>
         <h3>Where does it feel wrong?</h3>
+        <p class="brand-small" data-preview-map-instruction hidden>Tap the heel, top, or front of the shoe. You can also use the buttons below.</p>
+        <div class="bf-preview-shoe-map" data-preview-map hidden>
+          <img src="images/badgerfit-sample-loafer.webp" alt="" width="522" height="296" loading="lazy" decoding="async">
+          <svg viewBox="0 0 1792 1024" preserveAspectRatio="none" role="group" aria-label="Interactive shoe fit map">
+            <path d="M177 570Q190 484 266 438L470 430L554 523L544 682L431 786L250 751Q165 700 177 570Z" data-area="heel" role="button" tabindex="0" aria-label="Heel on shoe map" aria-pressed="true"></path>
+            <path d="M470 430Q620 388 778 393L1054 400L1168 498L1110 634L830 650L544 682L554 523Z" data-area="top" role="button" tabindex="0" aria-label="Top of foot on shoe map" aria-pressed="false"></path>
+            <path d="M1168 498L1280 434L1460 430L1586 473Q1637 508 1627 624L1598 720L1458 747L1260 696L1110 634Z" data-area="forefoot" role="button" tabindex="0" aria-label="Toes / forefoot on shoe map" aria-pressed="false"></path>
+          </svg>
+        </div>
         <div class="brand-demo-choices" role="group" aria-label="Preview a question by area">
           <button type="button" data-area="heel" aria-pressed="true">Heel <span aria-hidden="true">↗</span></button>
           <button type="button" data-area="forefoot" aria-pressed="false">Toes / forefoot <span aria-hidden="true">↗</span></button>
@@ -393,6 +413,6 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
 <script src="site-mobile-enhancements.js"></script>
 <script src="site-footer-signup.js"></script>
 <script src="site-reveal.js"></script>
-<script src="site-fit-preview.js?v=answer-choices"></script>
+<script src="site-fit-preview.js?v=shoe-map"></script>
 </body>
 </html>

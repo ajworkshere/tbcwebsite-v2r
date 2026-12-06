@@ -17,7 +17,7 @@
   function showArea(button) {
     const selected = questions[button.dataset.area];
     if (!selected) return;
-    areas.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    areas.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.area === button.dataset.area)));
     heading.textContent = selected.question;
     status.textContent = 'Tap an answer to see it selected.';
     options.replaceChildren(...selected.options.map((text, index) => {
@@ -36,9 +36,23 @@
       return option;
     }));
   }
-  areas.forEach(button => button.addEventListener('click', () => {
-    if (button.getAttribute('aria-pressed') !== 'true') showArea(button);
-  }));
+  areas.forEach(button => {
+    const select = () => {
+      if (button.getAttribute('aria-pressed') !== 'true') showArea(button);
+    };
+    button.addEventListener('click', select);
+    if (button.matches('path')) {
+      button.addEventListener('keydown', event => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        if (!event.repeat) select();
+      });
+    }
+  });
+  const map = preview.querySelector('[data-preview-map]');
+  const mapHint = preview.querySelector('[data-preview-map-instruction]');
+  if (map) map.hidden = false;
+  if (mapHint) mapHint.hidden = false;
   const initial = areas.find(button => button.getAttribute('aria-pressed') === 'true');
   if (initial) showArea(initial);
 })();
