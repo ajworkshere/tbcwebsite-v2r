@@ -141,17 +141,6 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
 <link rel="stylesheet" href="site-mobile-overrides.css">
 <link rel="stylesheet" href="site-brand.css">
 <style>
-  .bf-real-screen {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:center}
-  .bf-real-screen figure {margin:0;min-width:0}
-  .bf-real-screen img {display:block;width:100%;height:auto;border:1px solid #414141;border-radius:14px}
-  .bf-real-screen figcaption {margin-top:.65rem}
-  .bf-real-screen img[hidden], .bf-real-screen button[hidden] {display:none}
-  .bf-shot-toolbar {display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:0 0 .65rem}
-  .bf-shot-toolbar p {margin:0}
-  .bf-shot-theme {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:76px;padding:.4rem .85rem;color:#191919;background:#f5efe5;border:1px solid #bcb5ac;border-radius:999px;font:inherit;font-size:.875rem;font-weight:600;white-space:nowrap;cursor:pointer}
-  .bf-shot-theme[data-next-theme="dark"] {color:#fff;background:#232323;border-color:#9a9a9a}
-  .bf-shot-theme:focus-visible {outline:2px solid #fff;outline-offset:3px}
-  @media (max-width:720px) {.bf-real-screen {grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
   .bf-demo-answer-list {display:grid;gap:.5rem;margin:1rem 0 .75rem}
@@ -310,42 +299,6 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
     <p><strong>What to try first:</strong> If you’re seated somewhere you can, take the shoe off briefly to ease the pressure. If the squeeze returns when you put it back on, switch pairs when you can.</p>
     <p class="brand-small">Illustrative only. An actual Fit Check uses your answers and safety checks.</p>
   </details>
-  </section>
-  <section class="brand-section brand-wrap bf-real-screen" aria-labelledby="real-fit-check-title">
-    <div>
-      <p class="brand-kicker">Inside the app</p>
-      <h2 id="real-fit-check-title">Show us where the shoe feels wrong.</h2>
-      <p>Choose the area that feels uncomfortable. Fit Check then asks what you notice there, so a squeezed toe and a slipping heel don’t start with the same advice.</p>
-    </div>
-    <figure data-bf-shot>
-      <div class="bf-shot-toolbar">
-        <p class="brand-small" data-bf-shot-label aria-live="polite">Dark theme</p>
-        <button type="button" class="bf-shot-theme" data-bf-shot-switch data-next-theme="light" aria-label="Light: switch screenshot to light theme" aria-controls="badgerfit-screen-dark badgerfit-screen-light" hidden>Light</button>
-      </div>
-      <img id="badgerfit-screen-dark" src="images/badgerfit-fit-check-loafer-dark.webp" alt="BadgerFit’s dark-theme Fit Check for a loafer, with Toes / forefoot selected and the front of the shoe highlighted." width="640" height="712" loading="lazy" decoding="async">
-      <img id="badgerfit-screen-light" src="images/badgerfit-fit-check-loafer.webp" alt="BadgerFit’s light-theme Fit Check for a loafer, with Toes / forefoot selected and the front of the shoe highlighted." width="640" height="712" loading="lazy" decoding="async" hidden>
-      <figcaption class="brand-small">Actual BadgerFit screen, shown with a sample loafer.</figcaption>
-    </figure>
-    <script>
-      (() => {
-        const preview = document.querySelector('[data-bf-shot]');
-        const toggle = preview.querySelector('[data-bf-shot-switch]');
-        const label = preview.querySelector('[data-bf-shot-label]');
-        const dark = document.getElementById('badgerfit-screen-dark');
-        const light = document.getElementById('badgerfit-screen-light');
-        toggle.hidden = false;
-        toggle.addEventListener('click', () => {
-          const showLight = toggle.dataset.nextTheme === 'light';
-          dark.hidden = showLight;
-          light.hidden = !showLight;
-          label.textContent = showLight ? 'Light theme' : 'Dark theme';
-          const next = showLight ? 'Dark' : 'Light';
-          toggle.textContent = next;
-          toggle.dataset.nextTheme = next.toLowerCase();
-          toggle.setAttribute('aria-label', `${next}: switch screenshot to ${next.toLowerCase()} theme`);
-        });
-      })();
-    </script>
   </section>
   <div class="story-stack-group">
   <section class="brand-light-band story-stack-under-tall"><div class="brand-wrap brand-split"><div><p class="brand-kicker">Your Fit Check result</p><h2>A practical place<br>to start.</h2><p>Your answers help shape these suggestions. They’re starting points to consider—not a diagnosis or a guarantee that a change will solve the discomfort.</p><figure class="brand-footwear-visual"><img src="images/fit-check-card.jpg" alt="A polished dress shoe and tailored trousers in a dark, focused fit-study setting." width="1365" height="768" loading="lazy" decoding="async"><figcaption>Footwear fit study · Illustrative, not a product collection.</figcaption></figure></div><div class="brand-output-list"><details open><summary>What to try first</summary><p>One practical, reversible step to consider based on what you reported—such as an alternate lacing technique or testing with the original footbed.</p></details><details><summary>Why this may help</summary><p>A clear explanation connecting your reported shoe type and friction area to the suggested adjustment.</p></details><details><summary>What to avoid (Don’t do this yet)</summary><p>Common habits that may compound the problem, such as over-tightening laces or packing extra padding into tight spots.</p></details><details><summary>What to try next</summary><p>A secondary adjustment to consider if your first step doesn’t bring enough improvement.</p></details><details><summary>What may be affecting the fit</summary><p>Possible structural fit factors connected to your answers, such as last shape, collar stiffness, or instep depth. More than one factor may be involved.</p></details><details><summary>Visual fit map</summary><p>A visual diagram mapping where your reported discomfort sits along the shoe’s anatomy.</p></details><details><summary>After your next wear</summary><p>Record whether the adjustment helped, had no effect, or made things worse, adding useful evidence to your shoe’s history.</p></details><details><summary>When to pause</summary><p>Clear signs that it’s better to stop experimenting with the shoe or adjustment.</p></details><details><summary>When to seek professional advice</summary><p>If discomfort continues, worsens, or concerns you, or if you notice lingering numbness or swelling, speak with a qualified healthcare professional.</p></details></div></div></section>
