@@ -156,6 +156,14 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
   .bf-shot-theme[aria-checked="true"] .bf-shot-theme-track::after {left:16px}
   @media (max-width:720px) {.bf-real-screen {grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+  .bf-demo-answer-list {display:grid;gap:.5rem;margin:1rem 0 .75rem}
+  .bf-demo-answer {display:flex;align-items:center;gap:.6rem;min-height:44px;padding:.55rem .75rem;border:1px solid #666;border-radius:.65rem;background:#242424;color:#fff;cursor:pointer}
+  .bf-demo-answer:has(input:checked) {background:#f0e7db;border-color:#f0e7db;color:#181818}
+  .bf-demo-answer:focus-within {outline:2px solid #fff;outline-offset:2px}
+  .bf-demo-answer input {flex:none;width:1rem;height:1rem;margin:0;accent-color:#a14b31}
+  [data-preview-answer-status] {min-height:1.5em}
+</style>
 </head>
 <body>
 <a href="#main-content" class="brand-skip">Skip to content</a>
@@ -267,13 +275,16 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
       </div>
       <div class="brand-demo-question" aria-live="polite" aria-atomic="true">
         <span class="brand-kicker">02 / Describe what you notice</span>
-        <h3 data-preview-question>What happens at the back?</h3>
-        <ul data-preview-options>
-          <li>It lifts or slips out as I walk</li>
-          <li>It rubs or catches at the back</li>
-          <li>My whole foot slides forward</li>
-        </ul>
-        <p class="brand-small">Your choice changes the example question only. Nothing is saved.</p>
+        <h3 id="preview-fit-symptom" data-preview-question aria-live="polite">What happens at the back?</h3>
+        <div class="bf-demo-answer-list" data-preview-options role="group" aria-labelledby="preview-fit-symptom">
+          <ul>
+            <li>It lifts or slips out as I walk</li>
+            <li>It rubs or catches at the back</li>
+            <li>My whole foot slides forward</li>
+          </ul>
+        </div>
+        <p class="brand-small" data-preview-answer-status role="status"></p>
+        <p class="brand-small">This sample doesn’t save answers or generate a personal result.</p>
       </div>
     </div>
   <details class="brand-output-list">
@@ -384,6 +395,6 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
 <script src="site-mobile-enhancements.js"></script>
 <script src="site-footer-signup.js"></script>
 <script src="site-reveal.js"></script>
-<script src="site-fit-preview.js"></script>
+<script src="site-fit-preview.js?v=answer-choices"></script>
 </body>
 </html>
