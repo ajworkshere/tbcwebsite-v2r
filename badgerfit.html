@@ -148,12 +148,9 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
   .bf-real-screen img[hidden], .bf-real-screen button[hidden] {display:none}
   .bf-shot-toolbar {display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:0 0 .65rem}
   .bf-shot-toolbar p {margin:0}
-  .bf-shot-theme {display:inline-flex;align-items:center;gap:.55rem;min-height:44px;padding:.4rem .7rem;color:#fff;background:#1d1d1d;border:1px solid #757575;border-radius:999px;font:inherit;font-size:.875rem;white-space:nowrap;cursor:pointer}
+  .bf-shot-theme {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:76px;padding:.4rem .85rem;color:#191919;background:#f5efe5;border:1px solid #bcb5ac;border-radius:999px;font:inherit;font-size:.875rem;font-weight:600;white-space:nowrap;cursor:pointer}
+  .bf-shot-theme[data-next-theme="dark"] {color:#fff;background:#232323;border-color:#9a9a9a}
   .bf-shot-theme:focus-visible {outline:2px solid #fff;outline-offset:3px}
-  .bf-shot-theme-track {position:relative;display:inline-block;width:32px;height:18px;border:1px solid #929292;border-radius:999px;background:#444}
-  .bf-shot-theme-track::after {content:"";position:absolute;inset:2px auto auto 2px;width:12px;height:12px;border-radius:50%;background:#fff}
-  .bf-shot-theme[aria-checked="true"] .bf-shot-theme-track {background:#9b4329;border-color:#c68068}
-  .bf-shot-theme[aria-checked="true"] .bf-shot-theme-track::after {left:16px}
   @media (max-width:720px) {.bf-real-screen {grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
@@ -303,9 +300,7 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
     <figure data-bf-shot>
       <div class="bf-shot-toolbar">
         <p class="brand-small" data-bf-shot-label aria-live="polite">Dark theme</p>
-        <button type="button" class="bf-shot-theme" data-bf-shot-switch role="switch" aria-checked="true" aria-controls="badgerfit-screen-dark badgerfit-screen-light" hidden>
-          <span>Dark mode</span><span class="bf-shot-theme-track" aria-hidden="true"></span>
-        </button>
+        <button type="button" class="bf-shot-theme" data-bf-shot-switch data-next-theme="light" aria-label="Light: switch screenshot to light theme" aria-controls="badgerfit-screen-dark badgerfit-screen-light" hidden>Light</button>
       </div>
       <img id="badgerfit-screen-dark" src="images/badgerfit-fit-check-loafer-dark.webp" alt="BadgerFit’s dark-theme Fit Check for a loafer, with Toes / forefoot selected and the front of the shoe highlighted." width="640" height="712" loading="lazy" decoding="async">
       <img id="badgerfit-screen-light" src="images/badgerfit-fit-check-loafer.webp" alt="BadgerFit’s light-theme Fit Check for a loafer, with Toes / forefoot selected and the front of the shoe highlighted." width="640" height="712" loading="lazy" decoding="async" hidden>
@@ -320,11 +315,14 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
         const light = document.getElementById('badgerfit-screen-light');
         toggle.hidden = false;
         toggle.addEventListener('click', () => {
-          const isDark = toggle.getAttribute('aria-checked') !== 'true';
-          toggle.setAttribute('aria-checked', String(isDark));
-          dark.hidden = !isDark;
-          light.hidden = isDark;
-          label.textContent = isDark ? 'Dark theme' : 'Light theme';
+          const showLight = toggle.dataset.nextTheme === 'light';
+          dark.hidden = showLight;
+          light.hidden = !showLight;
+          label.textContent = showLight ? 'Light theme' : 'Dark theme';
+          const next = showLight ? 'Dark' : 'Light';
+          toggle.textContent = next;
+          toggle.dataset.nextTheme = next.toLowerCase();
+          toggle.setAttribute('aria-label', `${next}: switch screenshot to ${next.toLowerCase()} theme`);
         });
       })();
     </script>
