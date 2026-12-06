@@ -47,7 +47,7 @@ footer{padding:2rem clamp(1rem,6vw,6rem);border-top:1px solid var(--rule);displa
     <p class="lead">    Get BadgerFit product updates and release news. Subscribing doesn’t create an account or grant beta access. You can try the sample without signing up.</p>
     <form id="waitlistForm">
       <div class="row">
-        <div class="field"><label class="label" for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label class="label" for="name">Name (optional)</label><input id="name" name="name" type="text" autocomplete="name"></div>
         <div class="field"><label class="label" for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
       </div>
       <div class="field"><label class="label" for="interest">What are you most curious about?</label><textarea id="interest" name="interest" placeholder="Example: understanding fit, foot measurements, one uncomfortable shoe, or early product access"></textarea></div>
@@ -174,7 +174,7 @@ form.addEventListener('submit',function(e){
       // that case means the message was NOT queued for delivery. FormSubmit
       // sends that flag as the STRING "false", not a boolean, so compare as
       // a string. Only the true-success path may show the success state.
-      if(json && String(json.success)==='false'){
+      if(!json || String(json.success)!=='true'){
         throw new Error('FormSubmit has not been activated yet');
       }
       form.reset();
