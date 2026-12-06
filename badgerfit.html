@@ -7,11 +7,11 @@
 <link rel="icon" type="image/png" href="apple-touch-icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Fit Check | BadgerFit by The Badger Co.</title>
-<meta name="description" content="Meet Fit Check by BadgerFit. Describe an uncomfortable shoe and explore what to try first, what to avoid, and when to seek professional help. Early beta.">
+<meta name="description" content="Meet Fit Check by BadgerFit. Describe an uncomfortable shoe and explore what to try first, what to avoid, and when to seek professional help. The app is invite-only. Try the sample without signing in.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://thebadgerco.in/badgerfit.html">
 <meta property="og:title" content="Fit Check | BadgerFit by The Badger Co.">
-<meta property="og:description" content="Meet Fit Check by BadgerFit. Describe an uncomfortable shoe and explore what to try first, what to avoid, and when to seek professional help. Early beta.">
+<meta property="og:description" content="Meet Fit Check by BadgerFit. Describe an uncomfortable shoe and explore what to try first, what to avoid, and when to seek professional help. The app is invite-only. Try the sample without signing in.">
 <meta property="og:url" content="https://thebadgerco.in/badgerfit.html">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://thebadgerco.in/TBCL.png">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="The Badger Co. wordmark">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fit Check | BadgerFit by The Badger Co.">
-<meta name="twitter:description" content="Meet Fit Check by BadgerFit. Describe an uncomfortable shoe and explore what to try first, what to avoid, and when to seek professional help. Early beta.">
+<meta name="twitter:description" content="Meet Fit Check by BadgerFit. Describe an uncomfortable shoe and explore what to try first, what to avoid, and when to seek professional help. The app is invite-only. Try the sample without signing in.">
 <meta name="twitter:image" content="https://thebadgerco.in/TBCL.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
@@ -140,6 +140,27 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
 <link rel="stylesheet" href="site-overrides.css">
 <link rel="stylesheet" href="site-mobile-overrides.css">
 <link rel="stylesheet" href="site-brand.css">
+<style>
+</style>
+<style>
+  .bf-demo-answer-list {display:grid;gap:.5rem;margin:1rem 0 .75rem}
+  .bf-demo-answer {display:flex;align-items:center;gap:.6rem;min-height:44px;padding:.55rem .75rem;border:1px solid #666;border-radius:.65rem;background:#242424;color:#fff;cursor:pointer}
+  .bf-demo-answer:has(input:checked) {background:#f0e7db;border-color:#f0e7db;color:#181818}
+  .bf-demo-answer:focus-within {outline:2px solid #fff;outline-offset:2px}
+  .bf-demo-answer input {flex:none;width:1rem;height:1rem;margin:0;accent-color:#a14b31}
+  [data-preview-answer-status] {min-height:1.5em}
+</style>
+<style>
+  .bf-preview-shoe-map {position:relative;width:100%;aspect-ratio:522 / 296;border-radius:.85rem;overflow:hidden;background:#f6efe4;margin:.75rem 0}
+  .bf-preview-shoe-map[hidden] {display:none}
+  .bf-preview-shoe-map img,.bf-preview-shoe-map svg {position:absolute;inset:0;display:block;width:100%;height:100%}
+  .bf-preview-shoe-map img {pointer-events:none}
+  .bf-preview-shoe-map svg {touch-action:manipulation}
+  .bf-preview-shoe-map path {cursor:pointer;pointer-events:fill;fill:#dc8968;fill-opacity:0;stroke:none;vector-effect:non-scaling-stroke}
+  @media (hover:hover) {.bf-preview-shoe-map path[aria-pressed="false"]:hover {fill-opacity:.16;filter:blur(2px)}}
+  .bf-preview-shoe-map path[aria-pressed="true"] {fill-opacity:.42;filter:blur(3px)}
+  .bf-preview-shoe-map path:focus-visible {filter:none;stroke:#fff;stroke-width:3;outline:none}
+</style>
 </head>
 <body>
 <a href="#main-content" class="brand-skip">Skip to content</a>
@@ -156,25 +177,72 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
         <a href="vault.html" class="nav-link mono" data-nav-link>Vault</a>
         <a href="about.html" class="nav-link mono" data-nav-link>About</a>
       </div>
-      <a href="https://app.thebadgerco.in" class="nav-cta" data-nav-link>Open beta ↗</a>
+      <a href="#inside" class="nav-cta" data-nav-link>Sample Fit Check ↗</a>
     </div>
   </div>
 </nav>
 <main id="main-content" class="brand-main">
   <header class="brand-product-hero brand-wrap" id="fit-check">
-    <p class="brand-kicker">BadgerFit / Early beta</p>
-    <h1 data-word-reveal-hero>Understand your feet.<br>Find your next step.</h1>
+    <p class="brand-kicker">BadgerFit by The Badger Co. / Invite-only beta</p>
+    <h1 data-word-reveal-hero>Shoes uncomfortable?<br>Find one thing to try.</h1>
     <div>
-      <p class="brand-lead">Explore the fit of a pair, record how your feet feel, and use your experience to guide your next footwear choice.</p>
-      <a class="brand-button" href="https://app.thebadgerco.in">Open BadgerFit beta <span aria-hidden="true">↗</span></a>
-      <p class="brand-small">BadgerFit offers educational guidance, not medical diagnosis or treatment.</p>
+      <p class="brand-lead">Heel slipping in a meeting? Toes squeezed at an event? BadgerFit helps you figure out what to try with the shoes you’re wearing, or what to check before choosing your next pair.</p>
+      <a class="brand-button" href="#inside">Try a sample Fit Check <span aria-hidden="true">→</span></a>
+      <p class="brand-small">Try the sample without an account. The full app is invite-only.</p>
     </div>
     <figure class="brand-product-hero-visual">
       <img src="images/home/badgerfit-next-step.png" alt="A person in polished shoes taking the next step across a dark passage">
     </figure>
   </header>
+  <section class="brand-section brand-wrap" id="inside">
+    <div class="brand-section-head">
+      <p class="brand-kicker">A look inside</p>
+      <h2 data-word-reveal>Start where it<br>feels wrong.</h2>
+      <p>Pick a spot on the shoe to see the kind of question BadgerFit asks. The example result below is a separate, fixed loafer example.</p>
+    </div>
+    <p class="brand-kicker brand-demo-label">Interactive preview</p>
+    <div class="brand-demo" data-fit-preview>
+      <div class="brand-demo-start">
+        <span class="brand-kicker">01 / Choose an area</span>
+        <h3>Where does it feel wrong?</h3>
+        <p class="brand-small" data-preview-map-instruction hidden>Tap the heel, top, or front of the shoe. You can also use the buttons below.</p>
+        <div class="bf-preview-shoe-map" data-preview-map hidden>
+          <img src="images/badgerfit-sample-loafer.webp" alt="" width="522" height="296" loading="lazy" decoding="async">
+          <svg viewBox="0 0 1792 1024" preserveAspectRatio="none" role="group" aria-label="Interactive shoe fit map">
+            <path d="M177 570Q190 484 266 438L470 430L554 523L544 682L431 786L250 751Q165 700 177 570Z" data-area="heel" role="button" tabindex="0" aria-label="Heel on shoe map" aria-pressed="true"></path>
+            <path d="M470 430Q620 388 778 393L1054 400L1168 498L1110 634L830 650L544 682L554 523Z" data-area="top" role="button" tabindex="0" aria-label="Top of foot on shoe map" aria-pressed="false"></path>
+            <path d="M1168 498L1280 434L1460 430L1586 473Q1637 508 1627 624L1598 720L1458 747L1260 696L1110 634Z" data-area="forefoot" role="button" tabindex="0" aria-label="Toes / forefoot on shoe map" aria-pressed="false"></path>
+          </svg>
+        </div>
+        <div class="brand-demo-choices" role="group" aria-label="Preview a question by area">
+          <button type="button" data-area="heel" aria-pressed="true">Heel <span aria-hidden="true">↗</span></button>
+          <button type="button" data-area="forefoot" aria-pressed="false">Toes / forefoot <span aria-hidden="true">↗</span></button>
+          <button type="button" data-area="top" aria-pressed="false">Top of foot <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div class="brand-demo-question" aria-live="polite" aria-atomic="true">
+        <span class="brand-kicker">02 / Describe what you notice</span>
+        <h3 id="preview-fit-symptom" data-preview-question aria-live="polite">What happens at the back?</h3>
+        <div class="bf-demo-answer-list" data-preview-options role="group" aria-labelledby="preview-fit-symptom">
+          <ul>
+            <li>It lifts or slips out as I walk</li>
+            <li>It rubs or catches at the back</li>
+            <li>My whole foot slides forward</li>
+          </ul>
+        </div>
+        <p class="brand-small" data-preview-answer-status role="status"></p>
+        <p class="brand-small">This sample doesn’t save answers or generate a personal result.</p>
+      </div>
+    </div>
+  <details class="brand-output-list">
+    <summary>Fixed example result: toes squeezed in a loafer</summary>
+    <p><strong>What you told us:</strong> The sides of your toes feel squeezed.</p>
+    <p><strong>What to try first:</strong> If you’re seated and can take the shoe off, give your toes a short break. If the squeeze returns when you put it back on, switch pairs when you can.</p>
+    <p class="brand-small">This example stays the same no matter what you tap above. A real Fit Check uses your answers and safety checks.</p>
+  </details>
+  </section>
   <div class="story-stack-group">
-  <section class="brand-light-band story-stack-under"><div class="brand-wrap"><p class="brand-kicker">Start with what you need</p><h2>Three ways to begin.</h2><div class="brand-principles"><article><span>01 / Understand a pair</span><h3>Fit Check</h3><p>Explore what may be affecting the fit of one pair. Choose Quick Check or Full Fit Check within the flow.</p></article><article><span>02 / Understand your feet</span><h3>Foot Check</h3><p>Record how your feet feel beyond one specific pair.</p></article>    <article><span>03 / Explore shoes</span><h3>Shopper’s Deck</h3><p>Use your saved check notes to shape what you look for while shopping. Your brief develops as you save checks.</p></article></div><a class="brand-link" href="https://app.thebadgerco.in">Open BadgerFit <span aria-hidden="true">↗</span></a></div></section>
+  <section class="brand-light-band story-stack-under"><div class="brand-wrap"><p class="brand-kicker">Start with what you need</p><h2>When BadgerFit can help.</h2><div class="brand-principles"><article><span>01 / Wearing it now</span><h3>Find a first step</h3><p>Quick Check asks a few questions about one pair. Full Fit Check goes deeper when you have more time.</p></article><article><span>02 / Planning what to wear</span><h3>Choose your next pair</h3><p>Check toe room, heel hold and fastening before an event. In the beta, Shopper’s Deck can turn saved checks into a personal shopping brief.</p><a class="brand-link" href="vault.html#guides">Browse the fit guides</a></article><article><span>03 / Across more than one pair</span><h3>Notice how your feet feel</h3><p>Foot Check helps you record everyday discomfort that isn’t tied to one shoe.</p></article></div></div></section>
   <section class="brand-section brand-wrap story-stack-over" aria-labelledby="inside-badgerfit-heading">
     <p class="brand-kicker">BadgerFit features</p>
     <h2 id="inside-badgerfit-heading">What’s inside BadgerFit</h2>
@@ -226,44 +294,16 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
         <h3>Current beta:</h3>
         <ul>
           <li><strong>Adult eligibility:</strong> Intended for adults aged 18 and over.</li>
-          <li><strong>Question-based checks.</strong> Fit Check and Foot Check use structured questions. No camera or paper required. Camera Scan is not available in the public beta.</li>
-          <li><strong>Unbiased recommendations:</strong> No affiliate links, sponsored shoe placements, or in-app checkout.</li>
+          <li><strong>Question-based checks.</strong> Fit Check and Foot Check use structured questions. No camera or paper required. Camera Scan is not available in the invite-only beta.</li>
+          <li><strong>No commercial links:</strong> No affiliate links, sponsored shoe placements, or in-app checkout.</li>
         </ul>
       </div>
     </div>
   </section>
-  <section class="brand-section brand-wrap" id="inside">
-    <div class="brand-section-head">
-      <p class="brand-kicker">A look inside</p>
-      <h2 data-word-reveal>Start where it<br>feels wrong.</h2>
-      <p>Try the question preview below. These are real examples from the app; the full check asks for a little more context before offering guidance.</p>
-    </div>
-    <p class="brand-kicker brand-demo-label">Interactive preview</p>
-    <div class="brand-demo" data-fit-preview>
-      <div class="brand-demo-start">
-        <span class="brand-kicker">01 / Choose an area</span>
-        <h3>Where does it feel wrong?</h3>
-        <div class="brand-demo-choices" role="group" aria-label="Preview a question by area">
-          <button type="button" data-area="heel" aria-pressed="true">Heel <span aria-hidden="true">↗</span></button>
-          <button type="button" data-area="forefoot" aria-pressed="false">Toes / forefoot <span aria-hidden="true">↗</span></button>
-          <button type="button" data-area="top" aria-pressed="false">Top of foot <span aria-hidden="true">↗</span></button>
-        </div>
-      </div>
-      <div class="brand-demo-question" aria-live="polite" aria-atomic="true">
-        <span class="brand-kicker">02 / Describe what you notice</span>
-        <h3 data-preview-question>What happens at the back?</h3>
-        <ul data-preview-options>
-          <li>It lifts or slips out as I walk</li>
-          <li>It rubs or catches at the back</li>
-          <li>My whole foot slides forward</li>
-        </ul>
-        <p class="brand-small">Question preview only. Nothing entered here is saved.</p>
-      </div>
-    </div>
-  </section>
+
   <div class="story-stack-group">
   <section class="brand-light-band story-stack-under-tall"><div class="brand-wrap brand-split"><div><p class="brand-kicker">Your Fit Check result</p><h2>A practical place<br>to start.</h2><p>Your answers help shape these suggestions. They’re starting points to consider—not a diagnosis or a guarantee that a change will solve the discomfort.</p><figure class="brand-footwear-visual"><img src="images/fit-check-card.jpg" alt="A polished dress shoe and tailored trousers in a dark, focused fit-study setting." width="1365" height="768" loading="lazy" decoding="async"><figcaption>Footwear fit study · Illustrative, not a product collection.</figcaption></figure></div><div class="brand-output-list"><details open><summary>What to try first</summary><p>One practical, reversible step to consider based on what you reported—such as an alternate lacing technique or testing with the original footbed.</p></details><details><summary>Why this may help</summary><p>A clear explanation connecting your reported shoe type and friction area to the suggested adjustment.</p></details><details><summary>What to avoid (Don’t do this yet)</summary><p>Common habits that may compound the problem, such as over-tightening laces or packing extra padding into tight spots.</p></details><details><summary>What to try next</summary><p>A secondary adjustment to consider if your first step doesn’t bring enough improvement.</p></details><details><summary>What may be affecting the fit</summary><p>Possible structural fit factors connected to your answers, such as last shape, collar stiffness, or instep depth. More than one factor may be involved.</p></details><details><summary>Visual fit map</summary><p>A visual diagram mapping where your reported discomfort sits along the shoe’s anatomy.</p></details><details><summary>After your next wear</summary><p>Record whether the adjustment helped, had no effect, or made things worse, adding useful evidence to your shoe’s history.</p></details><details><summary>When to pause</summary><p>Clear signs that it’s better to stop experimenting with the shoe or adjustment.</p></details><details><summary>When to seek professional advice</summary><p>If discomfort continues, worsens, or concerns you, or if you notice lingering numbness or swelling, speak with a qualified healthcare professional.</p></details></div></div></section>
-  <section class="brand-final brand-wrap story-stack-over"><h2>Start with what feels off.</h2><a class="brand-button" href="https://app.thebadgerco.in">Open BadgerFit beta <span aria-hidden="true">↗</span></a><a class="brand-link" href="FAQs.html">Read FAQs <span aria-hidden="true">→</span></a></section>
+  <section class="brand-final brand-wrap story-stack-over brand-beta-signin" id="beta-sign-in" aria-labelledby="beta-sign-in-title"><div class="brand-beta-signin-copy"><p class="brand-kicker">Private beta</p><h2 id="beta-sign-in-title">Already invited?</h2><p>Log in with the account you were invited with.</p><a class="brand-button" href="https://app.thebadgerco.in">Beta tester sign-in <span aria-hidden="true">↗</span></a><a class="brand-link" href="FAQs.html">Read FAQs <span aria-hidden="true">→</span></a></div><figure class="brand-phone-visual"><img src="badgerfit-phone-login-charcoal.webp" style="filter:none" alt="A hand holding a phone showing the dark BadgerFit Log In screen, with empty email and password fields." width="821" height="913" loading="lazy" decoding="async"><figcaption>BadgerFit Log In screen.</figcaption></figure></section>
   </div>
 </main>
 
@@ -289,7 +329,7 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
       <h2>Explore</h2>
       <a href="badgerfit.html">BadgerFit</a>
       <a href="inside-badgerfit.html">Inside BadgerFit</a>
-      <a href="waitlist.html">Waitlist</a>
+      <a href="waitlist.html">Product updates</a>
     </nav>
     <nav class="footer-v2-nav footer-v2-company-nav" aria-label="Company">
       <h2>Company</h2>
@@ -327,6 +367,6 @@ footer{padding:2rem 1.25rem;display:flex;justify-content:space-between;align-ite
 <script src="site-mobile-enhancements.js"></script>
 <script src="site-footer-signup.js"></script>
 <script src="site-reveal.js"></script>
-<script src="site-fit-preview.js"></script>
+<script src="site-fit-preview.js?v=shoe-map"></script>
 </body>
 </html>

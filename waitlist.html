@@ -6,11 +6,11 @@
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="apple-touch-icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>Join the BadgerFit Waitlist</title>
-<meta name="description" content="Join the BadgerFit waitlist for product updates and future release news.">
+<title>Get BadgerFit product updates</title>
+<meta name="description" content="Get product updates and release news from BadgerFit.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://thebadgerco.in/waitlist.html">
-<meta property="og:title" content="Join the BadgerFit Waitlist">
+<meta property="og:title" content="Get BadgerFit product updates">
 <meta property="og:description" content="Get product updates and future release news from The Badger Co.">
 <meta property="og:url" content="https://thebadgerco.in/waitlist.html">
 <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="819">
 <meta property="og:image:alt" content="The Badger Co. wordmark">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Join the BadgerFit Waitlist">
+<meta name="twitter:title" content="Get BadgerFit product updates">
 <meta name="twitter:description" content="Get product updates and future release news from The Badger Co.">
 <meta name="twitter:image" content="https://thebadgerco.in/TBCL.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,10 +44,10 @@ footer{padding:2rem clamp(1rem,6vw,6rem);border-top:1px solid var(--rule);displa
   <section class="card">
     <div class="tag">Stay in the loop</div>
     <h1>Follow what comes next.</h1>
-    <p class="lead">    Get BadgerFit product updates and future access news. Fit Check is already available in early beta — you don’t need to join this list to try it.</p>
+    <p class="lead">    Get BadgerFit product updates and release news. Subscribing doesn’t create an account or grant beta access. You can try the sample without signing up.</p>
     <form id="waitlistForm">
       <div class="row">
-        <div class="field"><label class="label" for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label class="label" for="name">Name (optional)</label><input id="name" name="name" type="text" autocomplete="name"></div>
         <div class="field"><label class="label" for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
       </div>
       <div class="field"><label class="label" for="interest">What are you most curious about?</label><textarea id="interest" name="interest" placeholder="Example: understanding fit, foot measurements, one uncomfortable shoe, or early product access"></textarea></div>
@@ -60,12 +60,12 @@ footer{padding:2rem clamp(1rem,6vw,6rem);border-top:1px solid var(--rule);displa
       <p class="note form-error" id="waitlistError" hidden></p>
       <div class="actions">
         <button type="submit" class="btn">Get product updates</button>
-        <a href="badgerfit.html" class="btn secondary">See How It Works</a>
+        <a href="badgerfit.html#inside" class="btn secondary">Try a sample Fit Check</a>
       </div>
     </form>
     <div id="waitlistSuccess" class="success" aria-live="polite">
       <div class="tag">Thanks</div>
-      <h2 style="font:600 28px/1.1 var(--font-display);letter-spacing:-.025em;margin:.8rem 0">You’re on the waitlist.</h2>
+      <h2 style="font:600 28px/1.1 var(--font-display);letter-spacing:-.025em;margin:.8rem 0">You’re subscribed.</h2>
       <p class="lead" style="margin-bottom:0">We’ve received your details and will be in touch with product updates and future release news.</p>
     </div>
   </section>
@@ -92,7 +92,7 @@ footer{padding:2rem clamp(1rem,6vw,6rem);border-top:1px solid var(--rule);displa
       <h2>Explore</h2>
       <a href="badgerfit.html">BadgerFit</a>
       <a href="inside-badgerfit.html">Inside BadgerFit</a>
-      <a href="waitlist.html">Waitlist</a>
+      <a href="waitlist.html">Product updates</a>
     </nav>
     <nav class="footer-v2-nav footer-v2-company-nav" aria-label="Company">
       <h2>Company</h2>
@@ -174,7 +174,7 @@ form.addEventListener('submit',function(e){
       // that case means the message was NOT queued for delivery. FormSubmit
       // sends that flag as the STRING "false", not a boolean, so compare as
       // a string. Only the true-success path may show the success state.
-      if(json && String(json.success)==='false'){
+      if(!json || String(json.success)!=='true'){
         throw new Error('FormSubmit has not been activated yet');
       }
       form.reset();
