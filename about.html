@@ -83,6 +83,7 @@ footer{padding:2rem 1.75rem;display:flex;justify-content:space-between;align-ite
 <link rel="stylesheet" href="site-overrides.css">
 <link rel="stylesheet" href="site-mobile-overrides.css">
 <link rel="stylesheet" href="site-brand.css">
+<style>.badger-concept-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,2rem)}.badger-concept-grid figure{margin:0;min-width:0}.badger-concept-grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #7c5e4c;border-radius:14px}.badger-concept-grid figcaption{margin:.75rem 0 0;color:#bab2ad}.badger-concept-grid strong{color:#f3eee7}@media(max-width:600px){.badger-concept-grid{grid-template-columns:1fr;gap:1.5rem}}</style>
 </head>
 <body>
 <a href="#main-content" class="brand-skip">Skip to content</a>
@@ -105,15 +106,15 @@ footer{padding:2rem 1.75rem;display:flex;justify-content:space-between;align-ite
   </div>
 </nav>
 <main id="main-content" class="brand-main">
-  <header class="brand-about-hero brand-wrap"><p class="brand-kicker">About / The Badger Co.</p><h1 data-word-reveal-hero>About The Badger Co.</h1><p class="brand-lead">We started with an idea to sell shoes. It grew into a wider purpose: helping people understand how products fit them, recognise when a product may be the problem, and make better decisions.</p></header>
+  <header class="brand-about-hero brand-wrap"><p class="brand-kicker">About / The Badger Co.</p><h1 data-word-reveal-hero>About The Badger Co.</h1><p class="brand-lead">A formal shoe shouldn’t make you spend the day thinking about your feet. We’re building animal-free men’s footwear for working days, starting with a Derby designed with toe room in mind.</p></header>
   <div class="story-stack-group">
-  <section class="brand-light-band story-stack-under"><div class="brand-wrap"><p class="brand-kicker">What matters to us</p><h2>Everyday essentials,<br>designed around real needs.</h2><div class="brand-principles"><article><span>01</span><h3>Our Mission</h3><p>To create thoughtful products for professionals, shaped by real needs and informed by data.</p></article><article><span>02</span><h3>Our Vision</h3><p>A professional ecosystem where everyday essentials work better for the people who rely on them.</p></article><article><span>03</span><h3>Our Approach</h3><p>We listen to professionals, study their experiences, and use evidence and data to guide better product decisions—starting with footwear.</p></article></div></div></section>
+  <section class="brand-light-band story-stack-under"><div class="brand-wrap"><p class="brand-kicker">What matters to us</p><h2>Everyday essentials,<br>designed around real needs.</h2><div class="brand-principles"><article><span>01</span><h3>Our Mission</h3><p>To create thoughtful products for professionals, shaped by real needs and informed by data.</p></article><article><span>02</span><h3>Our Vision</h3><p>Over time, we want to make more of the everyday products professionals rely on.</p></article><article><span>03</span><h3>Our Approach</h3><p>We listen to professionals, study their experiences, and use evidence and data to guide better product decisions—starting with footwear.</p></article></div></div></section>
   <section class="brand-section brand-wrap brand-split story-stack-over" aria-labelledby="about-badgerfit-heading">
     <div>
-      <p class="brand-kicker">Our First Product</p>
+      <p class="brand-kicker">The app we built</p>
       <h2 id="about-badgerfit-heading" data-word-reveal>BadgerFit</h2>
       <p class="brand-lead">“We don't have your size.” For some men, those words turn finding a pair of shoes into a frustrating, sometimes embarrassing experience.</p>
-      <p>Even when you find your size, a shoe can still pinch, rub or slip. BadgerFit helps you explore why and find a practical place to start.</p>
+      <p>Even when you find your size, a shoe can still pinch, rub or slip. We built BadgerFit to help you describe what feels wrong and find a practical first step. The app is invite-only; the sample is open to everyone.</p>
       <div class="brand-actions"><a href="badgerfit.html" class="brand-button">Learn about BadgerFit <span aria-hidden="true">&rarr;</span></a></div>
     </div>
     <div class="about-fit-story">
@@ -123,25 +124,8 @@ footer{padding:2rem 1.75rem;display:flex;justify-content:space-between;align-ite
     </div>
   </section>
   </div>
-  <section class="brand-light-band" aria-labelledby="how-badgerfit-heading">
-    <div class="brand-wrap brand-split">
-      <div>
-        <p class="brand-kicker">How BadgerFit works</p>
-        <h2 id="how-badgerfit-heading">Start with what you notice.</h2>
-        <p class="brand-lead">Test practical changes before giving up on a pair.</p>
-      </div>
-      <div>
-        <div class="brand-output-list">
-          <details open><summary>When you need a first step</summary><p>You're at a conference, walking into a room full of people, when your right heel starts slipping out of your shoe. You don't want to spend the day thinking about every step. Open Quick Check, answer a few questions about the pair, and, when appropriate, get a “Try this first” suggestion to consider.</p></details>
-          <details open><summary>When you have time to understand more</summary><p>Later, continue with Full Fit Check for a closer look at what may be happening. Depending on your answers, you'll find Fit Guidance, a first step to try, what not to do yet, another adjustment and more about the issue. Sometimes, optional tools may be suggested too. Save your check and track your shoes so you can return to what you've tried.</p></details>
-          <details><summary>Look beyond one pair</summary><p>Foot Check helps you record how your feet feel in everyday life, even when your experience is not tied to a particular shoe. It considers the areas you select and context such as time spent on your feet.</p></details>
-          <details><summary>Build a useful record</summary><p>Save shoes and checks, revisit what you tried and record whether it helped. As your history grows, Insights can help you explore observations and patterns when there is enough information.</p></details>
-          <details><summary>Know the limits</summary><p>BadgerFit offers educational footwear guidance, not medical advice or a guarantee of fit. If discomfort persists, worsens or concerns you, speak with a qualified healthcare professional.</p></details>
-        </div>
-        <div class="brand-actions"><a href="badgerfit.html" class="brand-button">Explore BadgerFit <span aria-hidden="true">&rarr;</span></a></div>
-      </div>
-    </div>
-  </section>
+  <section class="brand-light-band" id="first-derby" aria-labelledby="first-derby-heading"><div class="brand-wrap brand-split"><div><p class="brand-kicker">Our first shoe / In development</p><h2 id="first-derby-heading">Meet our first Derby.</h2></div><div><p class="brand-lead">A men’s formal shoe for long working days, with animal-free materials and toe room in mind.</p><p>It’s in development and isn’t on sale yet.</p><a class="brand-link" href="waitlist.html">Get product updates <span aria-hidden="true">→</span></a></div></div></section>
+<section class="brand-section brand-wrap" aria-labelledby="brand-concepts-title"><div class="brand-section-head"><p class="brand-kicker">Concept illustrations</p><h2 id="brand-concepts-title">If our work had a physical home.</h2><p>Two imagined spaces, not existing shops or studios.</p></div><div class="badger-concept-grid"><figure><img src="images/badger-concept-workshop.webp" width="600" height="600" loading="lazy" decoding="async" alt="Concept illustration of a warm footwear workshop with a black Derby, shoe forms and material swatches on a walnut bench."><figcaption><strong>The Badger Co. workshop</strong><br>Where a formal shoe starts taking shape.</figcaption></figure><figure><img src="images/badger-concept-studio.webp" width="599" height="600" loading="lazy" decoding="async" alt="Concept illustration of a BadgerFit fitting studio with a try-on bench and shoe-fit drawings."><figcaption><strong>The BadgerFit fitting studio</strong><br>Where you’d sit down and work out what feels wrong.</figcaption></figure></div></section>
   <section class="brand-section about-product-quote-section" aria-label="A product principle">
     <div class="brand-wrap">
       <blockquote class="about-product-quote">Sometimes, the problem is in the product, not the person.</blockquote>
@@ -171,7 +155,7 @@ footer{padding:2rem 1.75rem;display:flex;justify-content:space-between;align-ite
       <h2>Explore</h2>
       <a href="badgerfit.html">BadgerFit</a>
       <a href="inside-badgerfit.html">Inside BadgerFit</a>
-      <a href="waitlist.html">Waitlist</a>
+      <a href="waitlist.html">Product updates</a>
     </nav>
     <nav class="footer-v2-nav footer-v2-company-nav" aria-label="Company">
       <h2>Company</h2>
