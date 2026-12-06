@@ -272,3 +272,15 @@ body{background:#080808;color:#f6f6f4}
   .story-stack-under-tall { position: sticky; top: 100px; z-index: 0; }
 }
 
+/* Homepage heel-slip example and invite-only sign-in visual. */
+.brand-heel-visual{margin:0;overflow:hidden;border:1px solid #292929;border-radius:24px;background:#171716}
+.brand-heel-visual img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.brand-heel-visual figcaption{padding:12px 16px;color:#d7d6d2;font:500 12px/1.5 var(--font-sans)}
+.brand-beta-signin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:36px;align-items:center;text-align:left;max-width:850px}
+.brand-beta-signin h2{margin-bottom:12px}
+.brand-beta-signin-copy>p:not(.brand-kicker){margin-bottom:24px;color:#bbb}
+.brand-beta-signin-copy>.brand-link{display:flex;justify-content:flex-start;margin-top:14px}
+.brand-beta-signin .brand-phone-visual{min-height:0;display:block;border-radius:20px}
+.brand-beta-signin .brand-phone-visual img{display:block;height:auto;object-fit:contain}
+.brand-beta-signin .brand-phone-visual figcaption{bottom:12px;left:12px;font-size:9px}
+@media(max-width:700px){.brand-beta-signin{grid-template-columns:1fr;gap:24px}.brand-beta-signin .brand-phone-visual{width:min(100%,280px)}}
